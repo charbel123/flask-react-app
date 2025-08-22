@@ -1,0 +1,24 @@
+{
+    "db_type": "sqlserver",
+    "server_name": "INT-PC3\\SQLSERVER2019",
+    "database_name": "test",
+    "postgres_host": "localhost",
+    "postgres_port": "5434",
+    "postgres_user": "postgres",
+    "postgres_password": "123456",
+    "postgres_db": "his",
+    "postgres_schema": "clinic",
+    "mysql_host": "localhost",
+    "mysql_port": "3306",
+    "mysql_user": "root",
+    "mysql_password": "password",
+    "mysql_db": "mydb",
+    "llm_base_url": "http://192.168.56.1:1234/v1",
+    "llm_model": "google/gemma-3-1b",
+    "available_llm_models": [
+        "google/gemma-3-12b",
+        "google/gemma-3-1b",
+        "google/gemma-3-27b"
+    ],
+    "system_prompt": ""
+}
